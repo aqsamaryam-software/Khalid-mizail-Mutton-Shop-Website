@@ -7,6 +7,12 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## Deploying on Render (free)
+
+In Render, choose **New → Blueprint**, connect this GitHub repository, and deploy the `render.yaml` configuration. Render will build the Docker image and provide a public `onrender.com` URL.
+
+The free web service spins down after 15 minutes without traffic and its filesystem is temporary. The app uses file-based sessions/cache, and its contact form currently displays a success message but does not send or store submissions.
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
